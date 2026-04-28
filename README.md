@@ -1,0 +1,1 @@
+Implements Role-Based Access Control (RBAC) within a RAG pipeline to restrict document retrieval based on user roles.
